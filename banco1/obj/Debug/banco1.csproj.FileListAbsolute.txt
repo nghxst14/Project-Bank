@@ -1,0 +1,7 @@
+C:\Users\André\source\repos\banco1\banco1\bin\Debug\banco1.exe.config
+C:\Users\André\source\repos\banco1\banco1\bin\Debug\banco1.exe
+C:\Users\André\source\repos\banco1\banco1\bin\Debug\banco1.pdb
+C:\Users\André\source\repos\banco1\banco1\obj\Debug\banco1.csproj.AssemblyReference.cache
+C:\Users\André\source\repos\banco1\banco1\obj\Debug\banco1.csproj.CoreCompileInputs.cache
+C:\Users\André\source\repos\banco1\banco1\obj\Debug\banco1.exe
+C:\Users\André\source\repos\banco1\banco1\obj\Debug\banco1.pdb

@@ -27,7 +27,7 @@ namespace banco1
             conta1.MostrarHistorico();
             conta2.MostrarHistorico();*/
 
-            Bank banco1 = new Bank("Banco Central Europeu");
+            Bank banco1 = new Bank("Banco Central");
 
             User user1 = new User("Emanuel Joaquim de Sousa Oliveira da Silva Morais");
 
